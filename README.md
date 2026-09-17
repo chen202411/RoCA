@@ -1,4 +1,4 @@
-# RoCA
+# RoCA: Robust Contrastive Adaptation for unsupervised anomaly detection
 
 
 ## 1. Environments
